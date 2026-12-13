@@ -314,12 +314,12 @@ export default function ProductShowroom() {
           <h3 className="text-xl sm:text-3xl font-bold text-slate-300 tracking-tight">
             Why Frontier Stone
           </h3>
-          <p className="text-slate-400 text-xs sm:text-xs sm:font-bold mt-2 max-w-2xl mx-auto leading-relaxed px-2">
+          <p className="text-slate-400 text-xs sm:text-[20px] sm:font-bold mt-2 max-w-2xl mx-auto leading-relaxed px-2">
             Direct mine-to-port mineral supply built for international industrial buyers with consistent bulk quality and transparent export execution.
           </p>
         </div>
 
-        <ul className="max-w-2xl mx-auto space-y-2.5 text-slate-400 text-xs sm:text-xs sm:font-bold leading-relaxed px-4 list-disc list-outside marker:text-slate-400">
+        <ul className="max-w-2xl mx-auto space-y-2.5 text-slate-400 text-xs sm:text-[20px] sm:font-bold leading-relaxed px-4 list-disc list-outside marker:text-slate-400">
           <li>
             Direct sourcing from verified mines in Hazara and Abbottabad for consistent bulk tonnage and zero middleman markup.
           </li>
