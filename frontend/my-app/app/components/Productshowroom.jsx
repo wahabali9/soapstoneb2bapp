@@ -316,7 +316,7 @@ export default function ProductShowroom() {
           </p>
         </div>
 
-        <ul className="max-w-2xl mx-auto space-y-3 text-slate-400 text-base md:text-lg leading-relaxed px-5 list-disc list-outside marker:text-slate-400">
+        <ul className="max-w-2xl mx-auto space-y-3 text-slate-400 text-base md:text-xs leading-relaxed px-5 list-disc list-outside marker:text-slate-400">
           <li>
             Direct sourcing from verified mines in Hazara and Abbottabad for consistent bulk tonnage and zero middleman markup.
           </li>
