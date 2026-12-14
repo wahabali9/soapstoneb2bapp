@@ -2,6 +2,9 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
+
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+
 export default function AdminAuth() {
   const [isRegistered, setIsRegistered] = useState(true);
   const [errorMsg, setErrorMsg] = useState("");
@@ -18,7 +21,7 @@ export default function AdminAuth() {
     setErrorMsg("");
     setSuccessMsg("");
 
-    const endpoint = isRegistered ? "/api/wahabaliadmin/login" : "/api/wahabaliadmin/register";
+    const endpoint = isRegistered ? `${API_URL}/api/wahabaliadmin/login` : `${API_URL}/api/wahabaliadmin/register`;
 
     try {
       const res = await fetch(endpoint, {

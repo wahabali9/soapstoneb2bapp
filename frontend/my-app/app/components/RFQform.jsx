@@ -155,7 +155,7 @@ export default function RFQForm() {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="w-5 h-5 text-teal-400 mb-0.5"
+                className="w-5 h-5 text-slate-300 mb-0.5"
                 aria-hidden="true"
               >
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
