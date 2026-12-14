@@ -148,7 +148,6 @@
 //     </main>
 //   );
 // }
-
 "use client";
 import { useState, useEffect } from "react";
 import AnimatedHeading from "./AnimateHeading";
@@ -199,8 +198,7 @@ export default function ProductShowroom() {
       description:
         "100% Asbestos-Free massive crystalline soapstone chunks mined directly from Hazara quarries with zero impurities, ideal for architectural slabs, carving, and heavy industrial milling.",
       purityOrBrightness: "Purity: 96-98% | Asbestos-Free",
-      imageUrl:
-        "",
+      imageUrl: "",
     },
     {
       _id: "default-2",
@@ -218,7 +216,7 @@ export default function ProductShowroom() {
     <main id="showroom" className="container mx-auto px-4 py-12 md:py-16 max-w-5xl">
       {/* Header Section */}
       <div className="text-center mb-10 md:mb-14">
-        <span className="bg-teal-950 border border-teal-800 text-teal-400 text-[10px] font-black px-3 py-1 rounded-md uppercase tracking-widest inline-block mb-3">
+        <span className="bg-teal-950 border border-teal-800 text-teal-400 text-sm font-black px-3.5 py-1.5 rounded-md uppercase tracking-widest inline-block mb-3">
           Direct Mine-to-FOB Supply
         </span>
 
@@ -226,13 +224,13 @@ export default function ProductShowroom() {
           <AnimatedHeading
             firstText="Our Mineral Portfolio"
             secondText="Industrial Grade SoapStone"
-            className="text-2xl md:text-5xl font-bold text-slate-300 tracking-tight text-center"
+            className="text-3xl md:text-5xl font-bold text-slate-300 tracking-tight text-center"
             typingSpeed={180}
             deletingSpeed={130}
           />
         </div>
 
-        <p className="text-slate-400 text-xs sm:text-xs sm:font-bold mt-3 max-w-2xl mx-auto leading-relaxed px-2">
+        <p className="text-slate-400 text-base md:text-lg mt-4 max-w-2xl mx-auto leading-relaxed px-2">
           Quarried and processed in the mineral-rich Hazara Division, KPK (Northern Pakistan). A metamorphic magnesium silicate rock (H
           <sub>2</sub>Mg<sub>3</sub>O<sub>12</sub>Si<sub>4</sub>) composed predominantly of talc with natural traces of magnesite, carbonate, mica, and quartz—certified 100% asbestos-free. Widely used across paints, cosmetics, pharmaceuticals, ceramics, and architectural countertops, floor tiles, facing stone, electrical panels, wood stoves, cooking slabs, ornamental carvings, and marking pencils.
         </p>
@@ -275,29 +273,28 @@ export default function ProductShowroom() {
                     alt={product.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   />
-                  <div className="absolute top-3 right-3 bg-slate-950/90 border border-teal-800/80 text-teal-300 text-[10px] font-bold px-2.5 py-1 rounded-lg backdrop-blur-md shadow-lg">
-                     Asbestos-Free • Lab Assay
+                  <div className="absolute top-3 right-3 bg-slate-950/90 border border-teal-800/80 text-teal-300 text-sm font-bold px-3 py-1 rounded-lg backdrop-blur-md shadow-lg">
+                    Asbestos-Free • Lab Assay
                   </div>
                 </button>
 
                 {/* Card Details */}
-                <div className="p-5 sm:p-6 text-xs flex-1 flex flex-col justify-between space-y-4">
-                  <div className="space-y-2">
-                    <h4 className="text-base sm:text-lg font-black text-slate-300">
+                <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+                  <div className="space-y-2.5">
+                    <h4 className="text-xl md:text-2xl font-black text-slate-300">
                       {product.title}
                     </h4>
-                    <p className="text-slate-400 leading-relaxed text-xs sm:text-xs">
+                    <p className="text-slate-400 leading-relaxed text-base">
                       {product.description}
                     </p>
-                  
                   </div>
 
                   {/* Technical Specs Footer */}
-                  <div className="pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
-                    <span className="font-mono font-bold text-teal-300 bg-teal-950/80 border border-teal-800/80 px-3 py-1.5 rounded-lg text-[11px] tracking-wide md:text-xs">
+                  <div className="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-mono font-bold text-teal-300 bg-teal-950/80 border border-teal-800/80 px-3 py-1.5 rounded-lg text-sm tracking-wide">
                       {purityText}
                     </span>
-                    <span className="text-[10px] text-slate-400 font-medium md:text-xs">
+                    <span className="text-sm text-slate-400 font-medium">
                       Bulk FOB Ready
                     </span>
                   </div>
@@ -311,15 +308,15 @@ export default function ProductShowroom() {
       {/* Why Frontier Stone — Single Text Color & Bullet Points */}
       <section className="mt-16 pt-12 border-t border-slate-800/80">
         <div className="text-center mb-6">
-          <h3 className="text-xl sm:text-3xl font-bold text-slate-300 tracking-tight">
+          <h3 className="text-2xl md:text-3xl font-bold text-slate-300 tracking-tight">
             Why Frontier Stone
           </h3>
-          <p className="text-slate-400 text-xs sm:text-[20px] sm:font-bold mt-2 max-w-2xl mx-auto leading-relaxed px-2">
+          <p className="text-slate-400 text-base md:text-lg mt-3 max-w-2xl mx-auto leading-relaxed px-2">
             Direct mine-to-port mineral supply built for international industrial buyers with consistent bulk quality and transparent export execution.
           </p>
         </div>
 
-        <ul className="max-w-2xl mx-auto space-y-2.5 text-slate-400 text-xs sm:text-[20px] sm:font-bold leading-relaxed px-4 list-disc list-outside marker:text-slate-400">
+        <ul className="max-w-2xl mx-auto space-y-3 text-slate-400 text-base md:text-lg leading-relaxed px-5 list-disc list-outside marker:text-slate-400">
           <li>
             Direct sourcing from verified mines in Hazara and Abbottabad for consistent bulk tonnage and zero middleman markup.
           </li>
@@ -343,13 +340,13 @@ export default function ProductShowroom() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-3">
-              <h3 className="text-sm sm:text-base font-bold text-slate-300">
+              <h3 className="text-lg font-bold text-slate-300">
                 {selectedProduct.title}
               </h3>
               <button
                 type="button"
                 onClick={() => setSelectedProduct(null)}
-                className="bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold px-3 py-1.5 rounded-lg"
+                className="bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-bold px-3.5 py-1.5 rounded-lg"
               >
                 ✕ Close
               </button>
